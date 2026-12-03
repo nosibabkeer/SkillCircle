@@ -13,12 +13,16 @@ Nosiba Nabil Bkeer
 >  Instructor: Dr.Ahmed AboZyada
 >  Project Objectives: The platform aims to make learning more accessible, interactive, and community-driven by connecting people based on the skills they can teach and the skills they want to learn.
  1- Create and manage their profiles.
-2-Add skills they can teach.
-3- Select skills they want to learn.
-4- Search for other users based on their skills.
-5- View user profiles and skill details.
-6- Connect with other users for skill exchange.
-7- Communicate and arrange skill-sharing sessions.
-8- Track their learning and teaching activities.
+ 2-Add skills they can teach.
+ 3- Select skills they want to learn.
+ 4- Search for other users based on their skills.
+ 5- View user profiles and skill details.
+ 6- Connect with other users for skill exchange.
+ 7- Communicate and arrange skill-sharing sessions.
+ 8- Track their learning and teaching activities.
+
+> Project Scope: SkillCircle aims to create an interactive skill-exchange platform that connects people who want to learn new skills with others who are willing to teach them. The platform provides an organized environment for skill sharing, collaboration, and continuous learning.
 
 >  Project Plan (5 Weeks)
+>  Project Link: The UX process: https://www.figma.com/board/uULqtZXEnIvsdWr1mrWf7W/skillcircle?node-id=0-1&t=B0ltn6CbwnxqYomh-1
+  The UI Process: https://www.figma.com/design/D818lLt2ObtExMfzF0a11S/skillcircle?node-id=1139-15453&t=Jzt1DODOsIeHgMjE-1
